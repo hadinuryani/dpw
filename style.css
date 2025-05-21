@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family: "Jost", sans-serif;
+}
+/* header */
+header{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    left: 0;
+    right: 0;
+    padding: 0 45px;
+    z-index: 999;
+    backdrop-filter: blur(10px);            
+    border: 1px solid transparent;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+header h1{
+    margin-left:10px ;
+}
+header nav ul{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 450px;
+    margin-right: 10px;
+}
+header li{
+    list-style-type: none;
+}
+header nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;   
+}
+header nav a:hover{
+    color: rgba(0, 255, 255, 0.692);    
+}
+.container-view{
+    height: 100vh;
+    padding-top: 150px ;
+    background: linear-gradient(to bottom right, #02735E, #038C3E, #0CF25D);
+    box-shadow: 0px 5px 10px  rgba(0, 0, 0, 0.288);
+}
+.main-view{
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    margin: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.main-view h1{
+    font-size: 35px;
+    color: #ffffff;
+    font-family: "Merienda", cursive;
+    text-shadow: 0 2px 1px black;
+}
+.container-view .main-view .piring{
+    width: 450px;
+    position: relative;
+    animation: muter 60s linear infinite;
+    animation-play-state: paused;
+}
+/* sampe sini */
+.container-view .scroll{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container-view .scroll img{
+    width: 50px;
+    padding-top: 40px;
+}
+/* content */
+.container{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+}
+.container .container-content{
+    width: 65%;
+    background-color: #E8F5E9;
+    border-radius: 10px;
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.434);
+}
+.container .container-sidebar{
+    width: 34%;
+    border-radius: 10px;
+    background-color:#E8F5E9;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.434);
+}
+/* sidebar */
+.container .container-sidebar h1{
+    padding: 20px;
+    text-align: center;
+}
+.container-content h1{
+    padding: 20px ;
+    font-size: 29px;
+    text-align: center;
+}
+.pemanis {
+    width: 100%;      
+    height: 100px;
+    margin-top: -75px;
+    margin-bottom: -30px;      
+    position: relative;
+    overflow: hidden;
+}
+.pemanis img {
+    width: 120px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    filter: drop-shadow(-2px 3px 3px rgba(0, 0, 0, 0.631));
+    animation: berjalan 20s linear infinite;
+}
+
+/* footer */
+footer{
+    padding: 30px;
+    background-color: #E8F5E9;
+}
+footer h2{
+    text-align: center;
+    padding-bottom: 10px;
+}
+footer .text{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /* justify-content: space-evenly; */
+    align-items: center;
+    /* padding: 10px 0; */
+}
+
+/* styling halaman 1 */
+
+ 
+            /* nanti nizam ngoding css nya di sini */
+
+
+
+/* styling halaman 2 */
+
+            /* nanti hadi ngoding css nya di sini  */
+
+.container-content .content-form{
+    margin: 0 40px;
+}
+.container-content .content-form #giziForm{
+    padding: 40px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(#024959e6,#026873e2);
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.216);
+}
+.container-content .content-form label{
+    display: inline-block;
+    padding: 10px;
+    font-size: 20px;
+}
+.container-content .content-form input[type="text"]{
+    width: 90%;
+    height: 40px;
+    margin: 0 20px ;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.361);
+}
+.container-content .content-form input[type="radio"]{
+    width: 14px;
+    height: 14px;
+    margin: 0 15px ;
+}
+.container-content .content-form select,input[type="date"]{
+    width: 120px;
+    height: 30px;
+    margin: 0 20px ;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.361);
+}
+.container-content .content-form input[type="checkbox"]{
+    width: 12px;
+    height: 12px;
+    margin: 0 15px ;
+}
+.container-content .content-form textarea{
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.549);
+    padding: 10px;
+    margin: 0 10px ;
+}
+.container-content .content-form input[type="submit"]{
+    width: 140px;
+    height: 35px;
+    margin: 30px 5px 0 ;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 1px 1px 1px black;
+}
+.container-content .content-form input[type="submit"]:hover{
+    background-color: #023373;
+    color: #fff;
+    box-shadow: 3px 3px 1px #bdcdeb;
+    border: none;   
+}
+/* tampilan error halaman form*/
+.container-content #error{
+    display: none;
+    width: 450px;
+    height: 300px;
+    margin: 70px 500px;
+    border-radius: 10px;
+    z-index: 10;
+    position: absolute ;
+    background-color: #fff;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.532);
+}
+.container-content #error h2{
+    padding: 0;
+    font-size: 30px;
+    text-align: center;
+}
+.container-content #error p{
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+}
+.container-content #error .close{
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    color: white;
+    background-color: crimson;
+    font-weight: 900;
+}
+#error .close:hover{
+    cursor: pointer;
+}
+
+/* sidebar halaman form page */
+.container-sidebar .sidebar-form-page{
+    /* height: 100dvh; */
+    margin: 0 30px;
+    padding: 50px 0 50px 30px;
+    background: linear-gradient(#024959e6,#026873e2);
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.216);
+    border-radius: 10px;
+}
+.sidebar-form-page ul li{
+    width: 100%;
+    height: 50px;
+    margin: 5px;
+    text-align:center;
+    list-style: none; 
+}
+.sidebar-form-page ul li a:hover{
+    background-color: #E8F5E9;
+    color: black;
+    
+}
+.sidebar-form-page ul li a{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-size: 20px;
+    line-height: 50px;
+    color: #fff;
+    display: inline-block;
+    text-decoration: none;
+}
+/* styling halaman 3 */
+
+
+
+    /* nanti qomar ngoding css nya di sini */
+
+
+
+/* styling halaman 4 */
+
+
+
+
+    /* nanti bunga ngoding css nya di sini */
+
+
+/* kalo mau nambahin animasi langsung taruh paling bawah aja <untuk semuanya> */
+
+
+/* animasi */
+@keyframes muter {
+    form {
+        transform : rotate(0deg);
+    }to{
+        transform : rotate(360deg)
+    }
+}
+@keyframes berjalan {
+  from {
+    transform: translateX(-150px); 
+  }
+  to {
+    transform: translateX(100vw);  
+  }
+}
