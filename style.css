@@ -87,24 +87,59 @@ header nav a:hover{
     display: flex;
     justify-content: space-between;
     margin: 30px;
+    gap: 7px;
 }
 .container .container-content{
-    width: 65%;
+    width: 70%;
     background-color: #E8F5E9;
     border-radius: 10px;
     box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.434);
 }
 .container .container-sidebar{
-    width: 34%;
+    width: 30%;
     border-radius: 10px;
     background-color:#E8F5E9;
     box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.434);
 }
+
 /* sidebar */
 .container .container-sidebar h1{
     padding: 20px;
     text-align: center;
 }
+.container-sidebar .sidebar{
+    height: auto;
+    margin: 0 30px;
+    padding: 50px 0 90px 30px;
+    background: linear-gradient(#024959e6,#026873e2);
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.216);
+    border-radius: 10px;
+}
+.sidebar ul li{
+    width: 100%;
+    height: 50px;
+    margin: 5px;
+    text-align:center;
+    list-style: none; 
+}
+.sidebar ul li a:hover{
+    background-color: #E8F5E9;
+    color: black;
+    
+}
+.sidebar ul li a{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-size: 18px;
+    font-weight:400;
+    line-height: 50px;
+    color: #fff;
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* sepeda berjalan*/
 .container-content h1{
     padding: 20px ;
     font-size: 29px;
@@ -140,12 +175,49 @@ footer .text{
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
-    /* justify-content: space-evenly; */
     align-items: center;
-    /* padding: 10px 0; */
 }
 
 /* styling halaman 1 */
+.container-content .content-hompage{
+    display: flex;
+    flex-direction: column;
+    margin: 0 40px 40px;
+}
+.container-content .content-hompage .content-1 h1,
+.container-content .content-hompage .content-2 h1{
+    text-align: start;
+    border-bottom: 2px solid green;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+.content-1 .FlexImg,
+.content-2 .FlexImg{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0 ; 
+}
+.content-hompage .content-1 .FlexImg img,
+.content-hompage .content-2 .FlexImg img{
+    width: 30%;
+    height: auto;
+    background-color: #BEEBC2;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+}
+.FlexImg img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+
+
 
  
             /* nanti nizam ngoding css nya di sini */
@@ -253,46 +325,69 @@ footer .text{
     cursor: pointer;
 }
 
-/* sidebar halaman form page */
-.container-sidebar .sidebar-form-page{
-    /* height: 100dvh; */
-    margin: 0 30px;
-    padding: 50px 0 50px 30px;
-    background: linear-gradient(#024959e6,#026873e2);
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.216);
-    border-radius: 10px;
-}
-.sidebar-form-page ul li{
-    width: 100%;
-    height: 50px;
-    margin: 5px;
-    text-align:center;
-    list-style: none; 
-}
-.sidebar-form-page ul li a:hover{
-    background-color: #E8F5E9;
-    color: black;
-    
-}
-.sidebar-form-page ul li a{
-    width: 100%;
-    border-top-left-radius: 20px;
-    border-bottom-left-radius: 20px;
-    font-size: 20px;
-    line-height: 50px;
-    color: #fff;
-    display: inline-block;
-    text-decoration: none;
-}
 /* styling halaman 3 */
 
+.tabel{
+    border: 4px solid#5EA795;
+    background-color: #5EA795;
+    width: 100%;
+    height: 500px;
+}
 
+caption{
+    font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+th{
+    background-color: #034159;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+}
+td{
+    background-color: #025951;
+    border-radius:3px ;
+    -webkit-border-radius:3px ;
+    -moz-border-radius:3px ;
+    -ms-border-radius:3px ;
+    -o-border-radius:3px ;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+}
+
+input{
+    width: 20px;
+    height: 20px;
+}
 
     /* nanti qomar ngoding css nya di sini */
 
 
 
 /* styling halaman 4 */
+/* .container-content .content-about{} */
+
+.container-content .content-about table {
+    font-size: 20px;  
+    margin: 0 30px 30px;
+    
+}
+table thead tr td{
+    text-align: center;
+}
+td {
+    border: 1px solid #000000;
+    padding: 15px;
+}
 
 
 
@@ -319,3 +414,4 @@ footer .text{
     transform: translateX(100vw);  
   }
 }
+

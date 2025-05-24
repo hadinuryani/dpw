@@ -4,12 +4,12 @@ const containerError = document.getElementById('error');
 let peringatanError = document.getElementById('peringatan-error');
 const close = document.querySelector('.close');
 
-const saatError = (error,borderErr) =>{
+const saatError = (error,inputYgError) =>{
   peringatanError.innerHTML = error;
   containerError.style.display = "block";
-  borderErr.style.border = "2px solid red";
-  borderErr.addEventListener("click",()=>{
-    borderErr.style.border = "none"
+  inputYgError.style.border = "2px solid red";
+  inputYgError.addEventListener("click",()=>{
+    inputYgError.style.border = "none";
   })
 }
 
@@ -109,6 +109,7 @@ form.addEventListener('submit', function(e) {
 
   e.target.submit();
 });
+
 
 // tombol close ketika error
 close.addEventListener('click',()=>{
