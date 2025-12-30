@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Form</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <h1>Healthy Plate</h1>
+      <!-- MENU -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="form.html">Form</a></li>
+          <li><a href="evaluation.html">Evaluation</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+     <!-- ===TAMPILAN HALAMAN AWAL===  -->
+    <div class="container-view">
+      <div class="main-view">
+        <h1>Nutrisi Bukan Pilihan, Tapi Kebutuhan</h1>
+        <div class="piring-wrapper">
+          <a href="https://pngtree.com/element/down?id=...">
+            <img class="piring" src="img/piring.png" alt="piring-sayur">
+          </a>
+        </div>
+      </div>
+      <div class="scroll">
+        <img src="img/scroll.gif" alt="scroll" >
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- CONTENT -->
+      <div class="container-content">
+
+        <div class="content-form">
+          <h1>Form Konsultasi Gizi & Kesehatan</h1>
+          <form id="giziForm">
+            <div>
+              <label for="nama">Nama Lengkap:</label><br>
+              <input type="text" id="nama" name="nama">
+              <small class="error-msg"></small>
+            </div>
+
+            <div>
+              <label for="usia">Usia:</label><br>
+              <input type="text" id="usia" name="usia">
+              <small class="error-msg"></small>
+            </div>
+
+            <div>
+              <label for="email">Email:</label><br>
+              <input type="text" id="email" name="email">
+              <small class="error-msg"></small>
+            </div>
+
+            <div id="gender-group">
+              <label>Jenis Kelamin:</label><br>
+              <input type="radio" id="laki" name="gender" value="Laki-laki">
+              <label for="laki">Laki-laki</label>
+              <input type="radio" id="perempuan" name="gender" value="Perempuan">
+              <label for="perempuan">Perempuan</label>
+              <small class="error-msg"></small>
+            </div>
+
+            <div>
+              <label for="aktivitas">Aktivitas Harian:</label><br>
+              <select id="aktivitas" name="aktivitas">
+                <option value="">-- Pilih --</option>
+                <option value="Sangat Aktif">Sangat Aktif</option>
+                <option value="Aktif">Aktif</option>
+                <option value="Kurang Aktif">Kurang Aktif</option>
+              </select>
+              <small class="error-msg"></small>
+            </div>
+
+            <div>
+              <label for="range-sayur">Frekuensi Konsumsi sayur:</label><br>
+              <select id="range-sayur" name="range-sayur">
+                <option value="">-- Pilih --</option>
+                <option value="Setiap Hari">Setiap Hari</option>
+                <option value="Beberapa Kali Seminggu">
+                  Beberapa Kali Seminggu
+                </option>
+                <option value="Jarang">Jarang</option>
+              </select>
+              <small class="error-msg"></small>
+            </div>
+
+            <div id="makanan">
+              <label>Makanan Favorit:</label><br>
+              <input type="checkbox" id="sayur" name="makanan" value="sayur">
+              <label for="sayur">Sayur</label>
+              <input type="checkbox" id="buah" name="makanan" value="buah">
+              <label for="buah">Buah</label>
+              <input type="checkbox" id="fast-food" name="makanan" value="fast food">
+              <label for="fast-food">Fast Food</label>
+              <input type="checkbox" id="lain-lain" name="makanan" value="lain-lain">
+              <label for="lain-lain">Lain-lain</label>
+              <small class="error-msg"></small>
+            </div>
+
+            <div>
+              <label for="komentar">Komentar atau pertanyaan:</label><br>
+              <textarea
+                id="komentar"
+                name="komentar"
+                placeholder="masukan komentar atau pertanyaan anda"
+              ></textarea>
+              <small class="error-msg"></small>
+            </div>
+
+            <div>
+              <label for="tanggal">Tanggal Evaluasi:</label><br>
+              <input type="date" id="tanggal" name="tanggal">
+              <small class="error-msg"></small>
+            </div>
+
+            <input type="submit" value="Kirim">
+          </form>
+
+          <!-- tampilan ketika di submit -->
+          <div id="modalSukses" class="modal-sukses" style="display: none">
+            <div class="modal-content">
+              <span class="close-modal" onclick="tutupModal()">×</span>
+              <h2>Terima kasih!</h2>
+              <p id="pesan-sukses"></p>
+              <button onclick="tutupModal()">Tutup</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- SIDEBAR  -->
+      <div class="container-sidebar">
+        <h1>Jelajahi Topik</h1>
+        <div class="sidebar">
+          <ul>
+            <li>
+              <a href="index.html#nutrisi">Nutrisi</a>
+            </li>
+            <li>
+              <a href="index.html#gizi">Gizi Seimbang</a>
+            </li>
+            <li>
+              <a href="index.html#jenis-gizi-makro">Jenis Gizi Makro</a>
+            </li>
+            <li>
+              <a href="index.html#jenis-gizi-makro">Jenis Gizi Mikro</a>
+            </li>
+            <li>
+              <a href="index.html#pilar">Pilar Gizi</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- animasi sepedah berjalan -->
+    </div>
+    <div class="pemanis">
+      <img src="img/sepeda.png" alt="sepeda">
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <h2>&copy; DPW-2024-2-A04_TA</h2>
+      <div class="text">
+        <p>Qomaruddin_240411100128</p>
+        <p>Ahmad Hadi Nuryani_240411100135</p>
+        <p>Badruz Zaman Ash Sholih_240411100140</p>
+        <p>Bunga Adenis Dea Fanny_240411100150</p>
+      </div>
+    </footer>
+    <!-- JS -->
+    <script src="main.js"></script>
+    <script src="animasi.js"></script>
+  </body>
+</html>
